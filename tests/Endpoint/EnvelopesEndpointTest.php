@@ -16,6 +16,10 @@ class EnvelopesEndpointTest extends EndpointTestCase
         self::assertDefaultEndpointPath(self::endpoint()->tags('foo'), '/api/envelopes/foo/tags');
         self::assertDefaultEndpointPath(self::endpoint()->notifications('foo'), '/api/envelopes/foo/notifications');
         self::assertDefaultEndpointPath(self::endpoint()->labels('foo'), '/api/envelopes/foo/labels');
+        self::assertDefaultEndpointPath(
+            self::endpoint()->timestampRenewals('foo'),
+            '/api/envelopes/foo/timestamp-renewals',
+        );
     }
 
     public function testCRUD(): void
