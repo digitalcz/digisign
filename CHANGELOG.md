@@ -16,6 +16,7 @@ Updates should follow the [Keep a CHANGELOG](http://keepachangelog.com/) princip
 - Deprecate `Branding.signerReturnUrl` in favor of `Branding.signedPage.redirectUrl`.
 - Add `AccountBilling.billingProfileId` and `AccountBilling.billingProfileStatus` properties.
 - Add `AccountBilling.advancedSettings` property.
+- Add `EnvelopeTimestampRenewalsEndpoint` with `list` method, available as `EnvelopesEndpoint.timestampRenewals`, and `EnvelopeTimestampRenewal` and `Timestamp` resources.
 
 ## [2.13.0] - 2026-10-07
 - Add new `AccountBilling` properties: `recipientRoleCc`, `recipientRoleApprover`, `smsNotifications`, `textTag`, `checkboxTag`, `attachmentTag`, `dateOfSignatureTag`, `optionalSignature`, `templateLimit`, `templateUsage`, `timestampsAtsa`, `timestampsPostSignum`, `timestampsRenewal`, `certificateAkv`, `certificateRemoteSign`
