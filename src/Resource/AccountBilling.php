@@ -122,6 +122,8 @@ class AccountBilling extends BaseResource
 
     public bool $inPersonSigning;
 
+    public bool $autosign;
+
     public bool $advancedSettings;
 
     public int $activeAccountUsage;
