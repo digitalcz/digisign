@@ -29,4 +29,6 @@ class NotificationChannels extends BaseResource
     public string $afterSent;
 
     public string $envelopeNotification;
+
+    public string $completedWithoutDocuments;
 }
